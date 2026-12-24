@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zaplite Smart Home</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div>
+        <h1>Zaplite Smart Home</h1>
+        <p class="subtitle">Local ESP32 Relay Controller</p>
+      </div>
+      <span id="conn-badge" class="badge badge-offline">Connecting...</span>
+    </header>
+
+    <section class="card auth-card">
+      <label for="api-key">API Key (<code>X-API-Key</code>)</label>
+      <div class="auth-row">
+        <input id="api-key" type="password" placeholder="Enter device API key" autocomplete="off" />
+        <button id="save-key-btn" type="button">Apply</button>
+      </div>
+      <p id="message" class="hint" role="status"></p>
+    </section>
+
+    <section id="channels" class="grid" aria-live="polite"></section>
+
+    <footer class="footer">
+      <span id="meta-ip">IP: —</span>
+      <span id="meta-rssi">RSSI: —</span>
+      <span id="meta-uptime">Uptime: —</span>
+    </footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

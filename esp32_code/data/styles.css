@@ -1,0 +1,82 @@
+:root {
+  color-scheme: light dark;
+  --bg: #0f172a;
+  --card: #1e293b;
+  --border: #334155;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --on: #16a34a;
+  --off: #dc2626;
+  --accent: #38bdf8;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+.container { max-width: 720px; margin: 0 auto; padding: 16px; }
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+h1 { margin: 0; font-size: 1.4rem; }
+.subtitle { margin: 4px 0 0; color: var(--muted); font-size: 0.9rem; }
+.badge {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+.badge-online { background: #14532d; color: #86efac; }
+.badge-offline { background: #7f1d1d; color: #fca5a5; }
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+}
+.auth-card { margin-bottom: 16px; }
+.auth-row { display: flex; gap: 8px; margin-top: 6px; }
+input {
+  flex: 1;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: #0b1220;
+  color: var(--text);
+}
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-weight: 600;
+  cursor: pointer;
+  background: var(--accent);
+  color: #082f49;
+}
+button.btn-on { background: var(--on); color: #fff; }
+button.btn-off { background: var(--off); color: #fff; }
+button.btn-toggle { background: #475569; color: #fff; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 12px;
+}
+.channel-title { display: flex; justify-content: space-between; align-items: center; }
+.channel-actions { display: flex; gap: 8px; margin-top: 12px; }
+.channel-actions button { flex: 1; }
+.hint { margin: 8px 0 0; font-size: 0.85rem; color: var(--muted); min-height: 1.2em; }
+.footer {
+  margin-top: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 0.82rem;
+  color: var(--muted);
+}
